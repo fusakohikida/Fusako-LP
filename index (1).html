@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7-Day Energy Reset | 波動調整セラピスト ひきだふさこ</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;700&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F7F3EE;
+    --deep: #2C2C2C;
+    --muted: #6B6460;
+    --accent: #8B7355;
+    --light-accent: #C4A882;
+    --teal: #4A7C7E;
+    --light-teal: #7FB5B7;
+    --white: #FFFFFF;
+    --section-bg: #F0EBE4;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background: var(--cream);
+    color: var(--deep);
+    line-height: 1.8;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(160deg, #1a2a2a 0%, #2C4A4C 50%, #3D6B6E 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 70% 40%, rgba(196,168,130,0.15) 0%, transparent 60%);
+  }
+
+  .hero-inner { position: relative; z-index: 1; max-width: 680px; }
+
+  .hero-eyebrow {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 0.25em;
+    color: var(--light-accent);
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+
+  .hero-sub {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(15px, 3.5vw, 20px);
+    font-weight: 300;
+    color: rgba(255,255,255,0.75);
+    line-height: 2;
+    margin-bottom: 32px;
+  }
+
+  .hero-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(28px, 6vw, 52px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.4;
+    margin-bottom: 20px;
+    letter-spacing: 0.02em;
+  }
+
+  .hero-title em {
+    font-style: normal;
+    color: var(--light-accent);
+  }
+
+  .hero-program {
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 300;
+    color: var(--light-teal);
+    letter-spacing: 0.1em;
+    margin-bottom: 48px;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    background: var(--light-accent);
+    color: var(--white);
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    padding: 18px 48px;
+    border-radius: 40px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(196,168,130,0.4);
+  }
+
+  .btn-primary:hover {
+    background: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(139,115,85,0.5);
+  }
+
+  /* SECTION BASE */
+  section { padding: 80px 24px; }
+
+  .container { max-width: 720px; margin: 0 auto; }
+
+  .section-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    color: var(--deep);
+  }
+
+  .section-title.center { text-align: center; }
+
+  /* PAIN SECTION */
+  .pain {
+    background: var(--white);
+  }
+
+  .pain-intro {
+    font-size: 16px;
+    color: var(--muted);
+    margin-bottom: 36px;
+    text-align: center;
+  }
+
+  .pain-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .pain-list li {
+    background: var(--cream);
+    border-left: 3px solid var(--teal);
+    padding: 16px 20px;
+    font-size: 15px;
+    line-height: 1.7;
+    border-radius: 0 8px 8px 0;
+  }
+
+  .pain-note {
+    text-align: center;
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    color: var(--teal);
+    font-weight: 700;
+    padding: 24px;
+    border: 1px solid var(--light-teal);
+    border-radius: 12px;
+  }
+
+  /* CAUSE SECTION */
+  .cause {
+    background: linear-gradient(135deg, #2C4A4C 0%, #1a2a2a 100%);
+    color: var(--white);
+  }
+
+  .cause .section-title { color: var(--white); }
+
+  .cause-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+
+  .cause-list li {
+    padding-left: 20px;
+    position: relative;
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+  }
+
+  .cause-list li::before {
+    content: '・';
+    position: absolute;
+    left: 0;
+    color: var(--light-accent);
+  }
+
+  .cause-body {
+    font-size: 15px;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.9;
+    margin-bottom: 20px;
+  }
+
+  .cause-conclusion {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    color: var(--light-accent);
+    font-weight: 700;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid rgba(196,168,130,0.4);
+    border-radius: 8px;
+  }
+
+  /* AFTER SECTION */
+  .after {
+    background: var(--section-bg);
+  }
+
+  .after-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 36px;
+  }
+
+  .after-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .after-list li::before {
+    content: '✓';
+    color: var(--teal);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .after-conclusion {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--teal);
+    text-align: center;
+    margin-top: 32px;
+  }
+
+  /* TESTIMONIAL */
+  .testimonial {
+    background: var(--white);
+  }
+
+  .testimonial-card {
+    background: var(--cream);
+    border-radius: 16px;
+    padding: 36px;
+    position: relative;
+  }
+
+  .testimonial-quote {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(18px, 3vw, 24px);
+    font-weight: 700;
+    color: var(--teal);
+    line-height: 1.6;
+    margin-bottom: 24px;
+  }
+
+  .testimonial-body {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--deep);
+    margin-bottom: 20px;
+  }
+
+  .testimonial-from {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: right;
+  }
+
+  /* REIKI SECTION */
+  .reiki {
+    background: linear-gradient(160deg, #3D6B6E 0%, #2C4A4C 100%);
+    color: var(--white);
+  }
+
+  .reiki .section-title { color: var(--white); }
+
+  .reiki-body {
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.9;
+    margin-bottom: 20px;
+  }
+
+  .reiki-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 32px;
+  }
+
+  .reiki-tag {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.9);
+  }
+
+  .reiki-why-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--light-accent);
+    margin-bottom: 20px;
+  }
+
+  .reiki-why-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+
+  .reiki-why-list li {
+    padding-left: 18px;
+    position: relative;
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+  }
+
+  .reiki-why-list li::before {
+    content: '・';
+    position: absolute;
+    left: 0;
+    color: var(--light-accent);
+  }
+
+  /* SKEPTIC SECTION */
+  .skeptic {
+    background: var(--section-bg);
+  }
+
+  .skeptic-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .skeptic-tag {
+    background: var(--white);
+    border: 1px solid var(--light-accent);
+    border-radius: 20px;
+    padding: 8px 18px;
+    font-size: 14px;
+    color: var(--accent);
+  }
+
+  .skeptic-body {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--deep);
+  }
+
+  /* STEPS */
+  .steps {
+    background: var(--white);
+  }
+
+  .step-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .step-card {
+    background: var(--cream);
+    border-radius: 16px;
+    padding: 28px;
+    border-left: 4px solid var(--teal);
+  }
+
+  .step-label {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    color: var(--teal);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+
+  .step-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--deep);
+    margin-bottom: 12px;
+  }
+
+  .step-body {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--muted);
+  }
+
+  /* WHY 7 DAYS */
+  .why7 {
+    background: linear-gradient(135deg, #1a2a2a 0%, #2C4A4C 100%);
+    color: var(--white);
+  }
+
+  .why7 .section-title { color: var(--white); }
+
+  .why7-subtitle {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--light-teal);
+    margin-bottom: 20px;
+  }
+
+  .why7-body {
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.9;
+  }
+
+  /* PRICE */
+  .price {
+    background: var(--cream);
+    text-align: center;
+  }
+
+  .price-card {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 48px 36px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .price-label {
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+
+  .price-amount {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(36px, 8vw, 56px);
+    font-weight: 700;
+    color: var(--deep);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .price-tax {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+
+  .price-includes {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 36px;
+    text-align: left;
+  }
+
+  .price-includes li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    color: var(--deep);
+  }
+
+  .price-includes li::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: var(--teal);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* CLOSING */
+  .closing {
+    background: linear-gradient(160deg, #2C4A4C 0%, #1a2a2a 100%);
+    color: var(--white);
+    text-align: center;
+    padding: 100px 24px;
+  }
+
+  .closing-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(20px, 4vw, 32px);
+    font-weight: 300;
+    color: rgba(255,255,255,0.9);
+    line-height: 2.2;
+    margin-bottom: 48px;
+  }
+
+  .closing-title strong {
+    font-weight: 700;
+    color: var(--light-accent);
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--deep);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 13px;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 600px) {
+    section { padding: 60px 20px; }
+    .price-card { padding: 36px 24px; }
+    .testimonial-card { padding: 28px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-eyebrow">波動調整セラピスト ひきだふさこ</p>
+    <p class="hero-sub">
+      毎日全力なのに、空回りしている気がする。<br>
+      そのモヤモヤの正体、わかりますか？<br>
+      仕事・家事・育児を抱えながら<br>「私はどうしたい？」を諦めないあなたへ
+    </p>
+    <h1 class="hero-title">
+      昇進も、家庭も、<br>
+      <em>自分の人生も。</em><br>
+      どれかを我慢し続けなくていい。
+    </h1>
+    <p class="hero-program">7-Day Energy Reset + Support</p>
+    <a href="https://lin.ee/yimUDxc" target="_blank" class="btn-primary">LINEで申し込む</a>
+  </div>
+</section>
+
+<!-- PAIN -->
+<section class="pain">
+  <div class="container">
+    <h2 class="section-title center">こんな状態、心当たりありませんか？</h2>
+    <ul class="pain-list">
+      <li>職場では本当はまだ挑戦したいのに、「今は家庭があるから」と昇進を遠慮している</li>
+      <li>家では、夫や子どもを優先するうちに自分の気持ちが後回しになっている</li>
+      <li>職場や家庭で、女王様になりたいわけじゃない。でも、都合のいい存在でいたいわけでもない</li>
+      <li>解決策が決まらなくて、同じことを考え続けて決められない</li>
+      <li>やりたい気持ちはあるのになぜか動けない</li>
+    </ul>
+    <p class="pain-note">これは、あなたの意志の弱さではありません。</p>
+  </div>
+</section>
+
+<!-- CAUSE -->
+<section class="cause">
+  <div class="container">
+    <h2 class="section-title">問題は性格ではなく<br>思考とエネルギーがズレていること</h2>
+    <p class="cause-body">40代の働く女性は、仕事・家庭・人間関係を同時に抱える中で、</p>
+    <ul class="cause-list">
+      <li>無意識の思い込み</li>
+      <li>過去の経験から作られた判断基準</li>
+      <li>周囲の期待を優先するクセ</li>
+    </ul>
+    <p class="cause-body">を知らないうちに同時に持ち続けています。<br>この状態で「もっと前向きに」とか「ちゃんと考えよう」とすると、思考だけが疲れていきます。</p>
+    <p class="cause-conclusion">必要なのは、考える前に、整えることです。</p>
+  </div>
+</section>
+
+<!-- AFTER -->
+<section class="after">
+  <div class="container">
+    <h2 class="section-title center">7日間のエネルギーリセットを<br>受けた後、この状態に戻っています</h2>
+    <ul class="after-list">
+      <li>頭の中のノイズが静かになる</li>
+      <li>「私はどうしたいか」が自然にイメージできる</li>
+      <li>家族の言動に振り回されなくなる</li>
+      <li>職場での判断がブレにくくなる</li>
+      <li>昇進や役割から逃げずに向き合える</li>
+      <li>友達や趣味の時間を取ることに罪悪感がなくなる</li>
+      <li>フラットで、落ち着いて選べる私になる</li>
+    </ul>
+    <p class="after-conclusion">頑張らなくても自然に行動できる状態に戻ります</p>
+    <div style="text-align:center; margin-top:40px;">
+      <a href="https://lin.ee/yimUDxc" target="_blank" class="btn-primary">LINEで申し込む</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testimonial">
+  <div class="container">
+    <h2 class="section-title center">受講された方の声</h2>
+    <div class="testimonial-card">
+      <p class="testimonial-quote">「アンコンシャスバイアス（無意識の思考のクセ）に気づけたのが一番大きかったです」</p>
+      <p class="testimonial-body">現状分析とヒーリングだけでなく、その後どう行動すればいいかまで具体的なアドバイスがついているプログラムは初めてでした。自分では気づいていなかった思考のクセが整理され、仕事も家庭も落ち着いて判断できるようになりました。</p>
+      <p class="testimonial-from">（40代・2児のママ）</p>
+    </div>
+  </div>
+</section>
+
+<!-- REIKI -->
+<section class="reiki">
+  <div class="container">
+    <h2 class="section-title">プログラムで行う<br>「レイキ」について</h2>
+    <p class="reiki-body">この7日間で行うヒーリングは、レイキ（Reiki）という日本発祥のエネルギーヒーリングを用いています。レイキは世界中で実践されており、</p>
+    <div class="reiki-tags">
+      <span class="reiki-tag">医療・看護・福祉分野でも補完的に活用</span>
+      <span class="reiki-tag">特別な信仰や暗示を必要としない</span>
+    </div>
+    <p class="reiki-body">という特徴があります。</p>
+    <p class="reiki-why-title">レイキを使う理由</p>
+    <p class="reiki-body">レイキは、あなたの望まない介入をしません。</p>
+    <ul class="reiki-why-list">
+      <li>考え方を押し付けない</li>
+      <li>変わることを強要しない</li>
+    </ul>
+    <p class="reiki-body">つまり、レイキエネルギーを受け取るには、あなたの受け取る気持ちが必要になります。<br><br>そして、エネルギーの滞りを静かに整えます。だからこそ、</p>
+    <ul class="reiki-why-list">
+      <li>感情が落ち着く</li>
+      <li>思考が整理される</li>
+      <li>判断がフラットになる</li>
+    </ul>
+    <p class="reiki-body">という変化が自然に起こります。</p>
+  </div>
+</section>
+
+<!-- SKEPTIC -->
+<section class="skeptic">
+  <div class="container">
+    <h2 class="section-title">このプログラムは<br>スピリチュアルが苦手な方ほど向いています</h2>
+    <div class="skeptic-tags">
+      <span class="skeptic-tag">考えすぎてしまう</span>
+      <span class="skeptic-tag">理性が先に動く</span>
+      <span class="skeptic-tag">納得できないと進めない</span>
+    </div>
+    <p class="skeptic-body">このプログラムはスピリチュアルな力を無理に「感じましょう」「信じましょう」というものではありません。そんな40代の働く女性が安心して受けられるように社会的に広く親しまれているレイキを選んでいます。</p>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="steps">
+  <div class="container">
+    <h2 class="section-title center">プログラム内容</h2>
+    <div class="step-grid">
+      <div class="step-card">
+        <p class="step-label">STEP 1 | Day 1</p>
+        <p class="step-title">ヒアリング（LINE / 5〜10分）</p>
+        <p class="step-body">今の状態・思考が止まるポイント・判断が揺れる場面などを一緒に整理します。この時点で、少し楽になる方が多いです。</p>
+      </div>
+      <div class="step-card">
+        <p class="step-label">STEP 2 | Day 1〜7</p>
+        <p class="step-title">遠隔ヒーリング（毎日10分）</p>
+        <p class="step-body">レイキを使って遠隔ヒーリングを行います。指定時間にリラックスするだけ。寝ていてもOKです。無理なくエネルギーの土台を整えます。</p>
+      </div>
+      <div class="step-card">
+        <p class="step-label">STEP 3 | Day 1〜7</p>
+        <p class="step-title">毎日のアドバイス（LINE）</p>
+        <p class="step-body">不安が出た時の整え方や判断がブレた時の考え方、行動に戻るための小さなヒントをLINEでお届けします。</p>
+      </div>
+      <div class="step-card">
+        <p class="step-label">STEP 4 | Day 7</p>
+        <p class="step-title">オンラインセッション</p>
+        <p class="step-body">7日間の変化の振り返り・今後の行動整理・仕事・家庭・自分時間のバランス設計などを行います。整った状態を続ける方法までお伝えします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY 7 DAYS -->
+<section class="why7">
+  <div class="container">
+    <h2 class="section-title">なぜ7日間なのか</h2>
+    <p class="why7-subtitle">長すぎると負担がかかり、短すぎると変化が定着しません</p>
+    <p class="why7-body">7日間は、思考とエネルギーのリズムが切り替わる最短で最善の期間です。忙しいあなたでも、無理なく体感できる時間になります。</p>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section class="price">
+  <div class="container">
+    <div class="price-card">
+      <p class="price-label">料金</p>
+      <p class="price-amount">¥16,500</p>
+      <p class="price-tax">税込</p>
+      <ul class="price-includes">
+        <li>7日間遠隔ヒーリング（毎日）</li>
+        <li>毎日のミニアドバイス（LINE）</li>
+        <li>最終オンラインセッション</li>
+      </ul>
+      <a href="https://lin.ee/yimUDxc" target="_blank" class="btn-primary">7日間エネルギーリセットに申し込む</a>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="container">
+    <p class="closing-title">
+      昇進も、<br>
+      家庭も、<br>
+      あなた自身の人生も、<br><br>
+      頑張るのをやめる必要は<strong>ありません。</strong><br><br>
+      でも、<br>
+      我慢し続ける必要も<strong>ありません。</strong><br><br>
+      ちゃんと考えて、<br>
+      ちゃんと選べる私に、<br>
+      今度こそ戻るチャンスです。
+    </p>
+    <a href="https://lin.ee/yimUDxc" target="_blank" class="btn-primary">LINEで申し込む</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 波動調整セラピスト ひきだふさこ</p>
+</footer>
+
+</body>
+</html>
